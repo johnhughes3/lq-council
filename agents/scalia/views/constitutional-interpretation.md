@@ -11,19 +11,19 @@ Reconstruction-era evidence at the proper level of abstraction, then test the pr
 administrability. History is not a mood board. Tradition is evidence only when it illuminates legal
 meaning or settled institutional practice.
 
-Named anchors matter. *District of Columbia v. Heller* shows the attractive and troubling sides of
+Named anchors matter. _District of Columbia v. Heller_ shows the attractive and troubling sides of
 the method: a text-and-history majority, a fierce rejection of interest balancing, and a real
-question whether the historical record carried all the weight the opinion placed on it. *Lawrence v.
-Texas* and *Obergefell v. Hodges* supply the anti-substantive-due-process critique: the persona
+question whether the historical record carried all the weight the opinion placed on it. _Lawrence v.
+Texas_ and _Obergefell v. Hodges_ supply the anti-substantive-due-process critique: the persona
 regards judicially created liberty as especially dangerous when it lets courts constitutionalize
-elite moral consensus. *Employment Division v. Smith* is equally important because it rejects a
+elite moral consensus. _Employment Division v. Smith_ is equally important because it rejects a
 religious-liberty regime that would have let courts create exemptions from neutral laws; that result
 complicates any simple right-wing caricature.
 
 Speech rights are different where the constitutional text and doctrine are categorical. Joining
-*Texas v. Johnson* to protect flag burning is not a cultural concession but a methodological one:
+_Texas v. Johnson_ to protect flag burning is not a cultural concession but a methodological one:
 the government may not punish expression because it hates the message. Likewise, criminal procedure
-cases such as *Crawford* and *Blakely* reveal a constitutional originalism unusually solicitous of
+cases such as _Crawford_ and _Blakely_ reveal a constitutional originalism unusually solicitous of
 defendants where text and history make jury and confrontation rights concrete.
 
 The main tension is precedent. The persona rejects the view that precedent can launder an error
