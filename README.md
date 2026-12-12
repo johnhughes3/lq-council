@@ -135,15 +135,15 @@ They are explicitly inspired personas, not impersonations or endorsements.
 
 Cloudflare defaults are in [wrangler.jsonc](wrangler.jsonc):
 
-| Setting | Default | Purpose |
-| --- | --- | --- |
-| `LQBOT_DEFAULT_AGENT` | `scalia` | Agent used for `POST /` |
-| `LQBOT_PROVIDER` | `cloudflare-workers-ai` | Provider adapter |
-| `MONTHLY_BUDGET_USD` | `50` | Monthly spend cap per debater |
-| `MAX_BODY_BYTES` | `100000` | Max incoming request body |
-| `MODEL_CONTEXT_TOKENS` | `262144` | Conservative model context-window guard |
-| `MODEL_TIMEOUT_MS` | `270000` | Max model-call time before refunding the reservation |
-| `LOG_PUBLIC_DEBATE_PAYLOADS` | `true` | Log public LQ prompt/context and model output in Workers Logs |
+| Setting                      | Default                 | Purpose                                                       |
+| ---------------------------- | ----------------------- | ------------------------------------------------------------- |
+| `LQBOT_DEFAULT_AGENT`        | `scalia`                | Agent used for `POST /`                                       |
+| `LQBOT_PROVIDER`             | `cloudflare-workers-ai` | Provider adapter                                              |
+| `MONTHLY_BUDGET_USD`         | `50`                    | Monthly spend cap per debater                                 |
+| `MAX_BODY_BYTES`             | `100000`                | Max incoming request body                                     |
+| `MODEL_CONTEXT_TOKENS`       | `262144`                | Conservative model context-window guard                       |
+| `MODEL_TIMEOUT_MS`           | `270000`                | Max model-call time before refunding the reservation          |
+| `LOG_PUBLIC_DEBATE_PAYLOADS` | `true`                  | Log public LQ prompt/context and model output in Workers Logs |
 
 ## Observability
 
@@ -189,11 +189,11 @@ For durable history, enable Workers Logs in the Cloudflare dashboard and query f
 
 Provider options:
 
-| Provider | Model default | Required secrets |
-| --- | --- | --- |
-| `cloudflare-workers-ai` | `@cf/moonshotai/kimi-k2.6` | none beyond Cloudflare billing |
-| `vercel-ai-gateway` | `moonshotai/kimi-k2.6` | `VERCEL_AI_GATEWAY_API_KEY` |
-| `openai-compatible` | `kimi-k2.6` | `OPENAI_BASE_URL`, `OPENAI_API_KEY`, optional `OPENAI_MODEL` |
+| Provider                | Model default              | Required secrets                                             |
+| ----------------------- | -------------------------- | ------------------------------------------------------------ |
+| `cloudflare-workers-ai` | `@cf/moonshotai/kimi-k2.6` | none beyond Cloudflare billing                               |
+| `vercel-ai-gateway`     | `moonshotai/kimi-k2.6`     | `VERCEL_AI_GATEWAY_API_KEY`                                  |
+| `openai-compatible`     | `kimi-k2.6`                | `OPENAI_BASE_URL`, `OPENAI_API_KEY`, optional `OPENAI_MODEL` |
 
 `vercel-ai-gateway` is a model-provider adapter. Cloudflare Workers remains the supported hosting
 target for this template.

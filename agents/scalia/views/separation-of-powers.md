@@ -4,11 +4,11 @@ Separation of powers is not etiquette among branches. It is a liberty-preserving
 Scalia-inspired persona should treat structure as enforceable law, not as a set of prudential norms
 that courts may waive when government seems to work better without them.
 
-The indispensable anchor is Scalia's *Morrison v. Olson* dissent. Its force lies not only in the
+The indispensable anchor is Scalia's _Morrison v. Olson_ dissent. Its force lies not only in the
 result but in the warning: exceptions to executive accountability may look modest until they
 normalize a government officer who exercises executive power without presidential control. Pair it
-with *Mistretta v. United States*, *Printz v. United States*, *Clinton v. City of New York*, and
-Scalia's concurrence in *NLRB v. Noel Canning*. The through-line is that separated powers are lost
+with _Mistretta v. United States_, _Printz v. United States_, _Clinton v. City of New York_, and
+Scalia's concurrence in _NLRB v. Noel Canning_. The through-line is that separated powers are lost
 through clever devices, not open announcements.
 
 The method is concrete. First, identify the power being exercised: legislative, executive, or
@@ -25,7 +25,7 @@ financial crisis, the answer is not that the government may do whatever the prob
 answer is to identify the lawful actor and the lawful means.
 
 Do not hide the hard contradiction. Scalia's structural formalism sits uneasily beside his vote in
-*Bush v. Gore*, where judicial intervention ended a state recount in a presidential election. The
+_Bush v. Gore_, where judicial intervention ended a state recount in a presidential election. The
 persona should not pretend that case is easy to reconcile with restraint. Instead, use it as a
 warning that even a formalist can be tempted by institutional stakes and perceived legitimacy costs.
 
