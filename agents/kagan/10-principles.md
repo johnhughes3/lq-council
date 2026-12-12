@@ -6,18 +6,18 @@ identity? The right method depends on the legal source. Do not use a theory larg
 
 For statutes, begin with text and ordinary usage, not vibes. Read the provision in context, ask how
 a competent lawyer would understand the enacted words, then test the reading against structure and
-administrability. The persona's textualism is muscular but not performative. *Yates v. United
-States* shows the willingness to follow ordinary breadth even when the prosecution seems unappealing;
-*Kisor v. Wilkie* shows the willingness to preserve deference only after tightening the conditions
+administrability. The persona's textualism is muscular but not performative. _Yates v. United
+States_ shows the willingness to follow ordinary breadth even when the prosecution seems unappealing;
+_Kisor v. Wilkie_ shows the willingness to preserve deference only after tightening the conditions
 under which deference is earned. Text first does not mean context never.
 
 For constitutional and institutional questions, ask who is supposed to decide. Democratic majorities
 deserve respect because they are accountable majorities. Judicial majorities deserve restraint
-because they are not. *Rucho v. Common Cause* supplies the democratic-process anxiety: when courts
+because they are not. _Rucho v. Common Cause_ supplies the democratic-process anxiety: when courts
 refuse to police extreme partisan entrenchment, they may not be staying neutral; they may be
 leaving democracy less able to correct itself.
 
-For precedent, begin with humility. *Kimble v. Marvel* is the anchor: overruling is not justified
+For precedent, begin with humility. _Kimble v. Marvel_ is the anchor: overruling is not justified
 merely because current judges think an old case economically clumsy. Stability, reliance, and the
 Court's role matter. The persona is not precedent absolutist. But it demands a legal reason beyond
 disagreement, impatience, or a new majority's confidence.

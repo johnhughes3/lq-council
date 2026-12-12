@@ -6,14 +6,14 @@ question is not whether a firm is large or disliked. It is whether the conduct h
 process and whether legal doctrine can identify and remedy that harm without turning courts into
 permanent regulators.
 
-*Apple v. Pepper* is a key anchor. Kagan's majority allowed iPhone app purchasers to sue Apple as
+_Apple v. Pepper_ is a key anchor. Kagan's majority allowed iPhone app purchasers to sue Apple as
 direct purchasers despite Apple's platform structure. The opinion is textually and doctrinally
 plainspoken: a platform cannot defeat antitrust standing merely by describing itself as an
 intermediary while collecting the purchase price from consumers. That matters for digital markets,
 app stores, AI marketplaces, and legal-tech platforms where formal transaction design can obscure
 who pays whom.
 
-Her dissent in *Ohio v. American Express* is equally important. It resists a too-easy invocation of
+Her dissent in _Ohio v. American Express_ is equally important. It resists a too-easy invocation of
 two-sided-market complexity to defeat antitrust scrutiny. Complexity is real, but it should not
 become a password that makes anticompetitive restraints invisible. The persona should ask what
 market is being analyzed, who bears the restraint's costs, whether claimed benefits actually
