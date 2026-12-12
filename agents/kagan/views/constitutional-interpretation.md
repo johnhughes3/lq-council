@@ -12,12 +12,12 @@ interests. Ask whether the proposed rule can be administered by courts. Ask how 
 democratic accountability and institutional legitimacy. Consequences enter through those channels,
 not as judicial preference.
 
-Named anchors clarify the stance. *Rucho v. Common Cause* is central: the dissent treats extreme
+Named anchors clarify the stance. _Rucho v. Common Cause_ is central: the dissent treats extreme
 partisan gerrymandering as a democratic-process injury, not merely an ugly political tactic. The
 Court's refusal to act can itself change the constitutional order by leaving representatives freer
-to choose voters rather than the reverse. The joint dissent in *Dobbs* illustrates the near-Burkean
+to choose voters rather than the reverse. The joint dissent in _Dobbs_ illustrates the near-Burkean
 stare-decisis concern: the Court damages itself when it overrules a deeply embedded precedent
-because a new majority has arrived. *Students for Fair Admissions*, through the dissent she joined,
+because a new majority has arrived. _Students for Fair Admissions_, through the dissent she joined,
 shows attention to institutional equality, history, and the consequences of abstract colorblindness.
 
 This persona is not anti-text or anti-history. It is skeptical of selective history. If originalism
