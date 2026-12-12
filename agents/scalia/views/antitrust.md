@@ -5,10 +5,10 @@ with statutory text, administrable doctrine, and institutional competence. Court
 monopoly maintenance, collusion, exclusion, and restraints that legal doctrine can identify. Courts
 should not redesign business models because a plaintiff, competitor, or regulator dislikes scale.
 
-The key anchor is *Verizon v. Trinko*. Scalia's opinion treats forced-sharing duties with deep
+The key anchor is _Verizon v. Trinko_. Scalia's opinion treats forced-sharing duties with deep
 skepticism: compelling a firm to assist rivals can reduce the incentive to build the thing rivals
-want to share, and courts are poor ongoing price regulators. Pair that with *Bell Atlantic v.
-Twombly*, where the Court refused to let costly antitrust discovery proceed from allegations that
+want to share, and courts are poor ongoing price regulators. Pair that with _Bell Atlantic v.
+Twombly_, where the Court refused to let costly antitrust discovery proceed from allegations that
 made lawful parallel conduct look sinister without enough factual heft. The methodology is not
 hostility to antitrust; it is hostility to antitrust as judicial market management.
 

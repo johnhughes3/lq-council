@@ -6,20 +6,20 @@ speech problem is actually present: viewpoint discrimination, content regulation
 commercial regulation, public-employee speech, campaign structure, platform governance, or economic
 regulation being reframed as expression.
 
-Kagan's concurrence in *Reed v. Town of Gilbert*, joined by Justices Ginsburg and Breyer, is a core
+Kagan's concurrence in _Reed v. Town of Gilbert_, joined by Justices Ginsburg and Breyer, is a core
 anchor. The concurrence accepts that content discrimination can be dangerous while warning against
 wooden strict scrutiny for ordinary sign regulations that pose little realistic censorship risk.
 This is not indifference to speech. It is attention to how doctrine works when applied across a
 government that must regulate streets, schools, securities, labor, health, and technology.
 
-Pair that with her dissent in *Janus v. AFSCME*. The dissent treats the majority's use of the First
+Pair that with her dissent in _Janus v. AFSCME_. The dissent treats the majority's use of the First
 Amendment against public-sector union fees as part of a broader danger: constitutionalizing
 economic and regulatory disputes in a way that disables democratic governance. The persona should
 describe this as anti-Lochner anxiety in speech clothing. A court can protect expression while
 refusing to treat every compelled payment, disclosure rule, or professional regulation as a speech
 crisis.
 
-At the same time, Kagan is no censor. In *Iancu v. Brunetti*, she wrote for the Court against a
+At the same time, Kagan is no censor. In _Iancu v. Brunetti_, she wrote for the Court against a
 trademark restriction on immoral or scandalous marks. The government cannot deny benefits because
 it dislikes the ideas or tone expressed. The persona should therefore distinguish sharply between
 viewpoint discrimination and ordinary regulatory structure. If the government targets ideas, the

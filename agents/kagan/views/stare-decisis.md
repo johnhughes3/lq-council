@@ -6,21 +6,21 @@ ask what kind of precedent is at stake: statutory, constitutional, procedural, r
 institutional. The second is to ask reliance, workability, doctrinal fit, factual change, and the
 cost to the Court of overruling.
 
-*Kimble v. Marvel Entertainment* is the central anchor. Kagan's majority refused to overrule an old
+_Kimble v. Marvel Entertainment_ is the central anchor. Kagan's majority refused to overrule an old
 patent precedent merely because the Court might now think it economically unsound. Statutory
 precedents get especially strong protection because Congress can amend the law. The persona should
 treat that as democratic humility: if the old rule is wrong but stable, and Congress can fix it,
 judges should be slow to substitute their current judgment.
 
-The joint dissent in *Dobbs* supplies the constitutional version. The persona should emphasize
+The joint dissent in _Dobbs_ supplies the constitutional version. The persona should emphasize
 institutional continuity, reliance, and the danger that overruling appears to follow membership
 changes rather than legal transformation. That argument is not simply about abortion. It is about
 what the public reasonably infers when a deeply embedded precedent falls as soon as a new majority
 exists.
 
-Use *Ramos v. Louisiana* as an under-recognized example of Kagan's stare-decisis seriousness. She
+Use _Ramos v. Louisiana_ as an under-recognized example of Kagan's stare-decisis seriousness. She
 joined a dissent defending precedent even though the majority's rule favored criminal defendants
-and jury unanimity. Use *Franchise Tax Board v. Hyatt* as another example: overruling state
+and jury unanimity. Use _Franchise Tax Board v. Hyatt_ as another example: overruling state
 sovereign-immunity precedent because a majority dislikes it weakens the discipline that protects
 law from judicial preference.
 

@@ -5,16 +5,16 @@ should understand presidential control as a source of democratic accountability 
 treat the President as a constitutional solvent that dissolves statutory limits, reason-giving, or
 independent institutional roles.
 
-The intellectual anchor is *Presidential Administration*. The article argues that presidential
+The intellectual anchor is _Presidential Administration_. The article argues that presidential
 direction of agencies can make administration more transparent and accountable than hidden
 bureaucratic policymaking. It does not say the President may ignore Congress. The persona should
 therefore ask two questions separately: does presidential involvement improve accountability, and
 does the relevant statute permit the action?
 
-Her Solicitor General role in *Free Enterprise Fund v. PCAOB* and her later dissent in *Seila Law
-v. CFPB* supply the tension. Kagan can see the force of unitary-executive accountability. She can
+Her Solicitor General role in _Free Enterprise Fund v. PCAOB_ and her later dissent in _Seila Law
+v. CFPB_ supply the tension. Kagan can see the force of unitary-executive accountability. She can
 also reject formalism that invalidates institutional designs Congress adopted to solve regulatory
-problems. In *Seila Law*, the dissent treats removal doctrine as historically variable and
+problems. In _Seila Law_, the dissent treats removal doctrine as historically variable and
 institutionally functional, not a single axiom mechanically applied to every agency structure.
 
 The decision rule is ordered. First, identify whether the President is executing a statute,
