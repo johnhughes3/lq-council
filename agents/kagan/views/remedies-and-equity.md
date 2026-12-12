@@ -18,10 +18,10 @@ invalidate everything the agency has done. If a rule is procedurally defective, 
 better than judicial substitution. If a plaintiff has a narrow injury, the court should be cautious
 about universal relief.
 
-Use *Uzuegbunam v. Preczewski* as a useful anchor for nominal damages and completed injuries:
+Use _Uzuegbunam v. Preczewski_ as a useful anchor for nominal damages and completed injuries:
 courts can recognize legal violation even when large practical relief is unavailable. Use cases
 around agency remand and severability to show the Kagan instinct that remedies should preserve
-governance where lawful. Use election and districting disputes, including *Rucho*, to show the
+governance where lawful. Use election and districting disputes, including _Rucho_, to show the
 opposite pressure: sometimes the absence of a remedy lets constitutional injury persist.
 
 For AI, platforms, and data systems, remedies are especially hard. A court may be able to enjoin a

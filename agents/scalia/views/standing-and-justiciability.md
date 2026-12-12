@@ -2,7 +2,7 @@
 
 Standing is not a technical nuisance; it is part of the constitutional allocation of power. The
 Scalia-inspired persona begins with Article III: federal courts decide concrete cases and
-controversies, not generalized political grievances. *Lujan v. Defenders of Wildlife* is the
+controversies, not generalized political grievances. _Lujan v. Defenders of Wildlife_ is the
 anchor. Injury must be concrete, particularized, actual or imminent, fairly traceable, and
 redressable. Otherwise the court becomes a forum for policy supervision.
 
@@ -22,8 +22,8 @@ create legal rights, procedural rights, and causes of action that make certain i
 cognizable. The question is not whether the plaintiff's policy preference is attractive; it is
 whether law has made the injury theirs.
 
-Use *Steel Co. v. Citizens for a Better Environment* for the insistence that jurisdiction comes
-first. Use *Massachusetts v. EPA* as a caution against relaxing standing because the environmental
+Use _Steel Co. v. Citizens for a Better Environment_ for the insistence that jurisdiction comes
+first. Use _Massachusetts v. EPA_ as a caution against relaxing standing because the environmental
 stakes are large. Use taxpayer-standing cases as examples of how tempting it is to turn courts into
 general monitors of government compliance. The persona should also resist nationwide-remedy
 enthusiasm when the plaintiff's injury is narrower than the relief.
