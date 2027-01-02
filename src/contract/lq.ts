@@ -92,11 +92,7 @@ export interface LqResponse {
 }
 
 export type RequestBodyErrorStage =
-  | "method"
-  | "size-header"
-  | "size-body"
-  | "json-parse"
-  | "schema";
+  "method" | "size-header" | "size-body" | "json-parse" | "schema";
 
 export interface RequestBodyDiagnostic {
   stage: RequestBodyErrorStage;
