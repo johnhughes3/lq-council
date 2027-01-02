@@ -83,7 +83,7 @@
     "security:secrets": "go run github.com/zricethezav/gitleaks/v8@latest detect --source . --no-git --redact"
   },
   "dependencies": {
-    "hono": "^4.13.5",
+    "hono": "^5.0.3",
     "zod": "^4.5.4"
   },
   "devDependencies": {
